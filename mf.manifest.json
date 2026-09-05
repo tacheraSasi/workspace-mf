@@ -1,0 +1,517 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "dir": "bible-master",
+      "git": "https://github.com/ekilie/openbiblia.git"
+    },
+    {
+      "dir": "coding-challanges/ccwc-go",
+      "git": "https://github.com/tachRoutine/ccwc-go.git"
+    },
+    {
+      "dir": "cpp/malloc",
+      "git": "https://github.com/tacheraSasi/malloc.git"
+    },
+    {
+      "dir": "ekilie/beamdrop/beamdrop-skills",
+      "git": "https://github.com/ekilie/beamdrop-skills.git"
+    },
+    {
+      "dir": "ekilie/beamdrop/npm",
+      "git": "https://github.com/ekilie/beamdrop-npm.git"
+    },
+    {
+      "dir": "ekilie/bucket-go",
+      "git": "https://github.com/ekilie/bucket-go.git"
+    },
+    {
+      "dir": "ekilie/cloud",
+      "git": "https://github.com/ekilie/cloud.git"
+    },
+    {
+      "dir": "ekilie/esportarenatz",
+      "git": "https://github.com/tacheraSasi/esportarenatz.git"
+    },
+    {
+      "dir": "ekilie/listen",
+      "git": "https://github.com/ekilie/listen.git"
+    },
+    {
+      "dir": "go/asynq",
+      "git": "https://github.com/tacheraSasi/asynq.git"
+    },
+    {
+      "dir": "go/beamdrop",
+      "git": "https://github.com/ekilie/beamdrop.git"
+    },
+    {
+      "dir": "go/bt-sleepd",
+      "git": "https://github.com/tacheraSasi/bt-sleepd.git"
+    },
+    {
+      "dir": "go/ddos-sim",
+      "git": "https://github.com/tachRoutine/ddos-sim"
+    },
+    {
+      "dir": "go/ellie",
+      "git": "https://github.com/tacheraSasi/ellie.git"
+    },
+    {
+      "dir": "go/expobump",
+      "git": "https://github.com/tacheraSasi/expobump.git"
+    },
+    {
+      "dir": "go/flip-coin",
+      "git": "https://github.com/tacheraSasi/flip-coin.git"
+    },
+    {
+      "dir": "go/fullstack",
+      "git": "https://github.com/tacheraSasi/go-fullstack.git"
+    },
+    {
+      "dir": "go/fullstack-react-tailwind",
+      "git": "https://github.com/tacheraSasi/go-api-starter.git"
+    },
+    {
+      "dir": "go/glaze",
+      "git": "https://github.com/tacheraSasi/glaze.git"
+    },
+    {
+      "dir": "go/go-api-starter",
+      "git": "https://github.com/tacheraSasi/go-api-starter.git"
+    },
+    {
+      "dir": "go/go-money",
+      "git": "https://github.com/tacheraSasi/go-money.git"
+    },
+    {
+      "dir": "go/gowget",
+      "git": "https://github.com/tacheraSasi/gowget.git"
+    },
+    {
+      "dir": "go/has",
+      "git": "https://github.com/tacheraSasi/has.git"
+    },
+    {
+      "dir": "go/ignas",
+      "git": "https://github.com/akili-frontend/ignas.git"
+    },
+    {
+      "dir": "go/marksweep-gc",
+      "git": "https://github.com/tacheraSasi/marksweep-gc.git"
+    },
+    {
+      "dir": "go/mdcli",
+      "git": "https://github.com/tacheraSasi/mdcli.git"
+    },
+    {
+      "dir": "go/mockwails",
+      "git": "https://github.com/tacheraSasi/mockwails.git"
+    },
+    {
+      "dir": "go/notifyrun",
+      "git": "https://github.com/tacheraSasi/notifyrun.git"
+    },
+    {
+      "dir": "go/ntfy-tryout",
+      "git": "git@github.com:tacheraSasi/ntfy-tryout.git"
+    },
+    {
+      "dir": "go/personal-greetings-gen",
+      "git": "https://github.com/tacheraSasi/personal-greeting-card-generator.git"
+    },
+    {
+      "dir": "go/pgrelay",
+      "git": "https://github.com/tacheraSasi/pgrelay.git"
+    },
+    {
+      "dir": "go/practice",
+      "git": "https://github.com/tachRoutine/golang-daily.git"
+    },
+    {
+      "dir": "go/qrgen",
+      "git": "https://github.com/jooh-star/go-qr-gen.git"
+    },
+    {
+      "dir": "go/skm",
+      "git": "https://github.com/tacheraSasi/skm.git"
+    },
+    {
+      "dir": "go/ssh-me",
+      "git": "https://github.com/tacheraSasi/ssh-me.git"
+    },
+    {
+      "dir": "go/stripaudio",
+      "git": "https://github.com/tacheraSasi/stripaudio.git"
+    },
+    {
+      "dir": "go/supabase-cli",
+      "git": "https://github.com/tacheraSasi/supabase-cli.git"
+    },
+    {
+      "dir": "go/templui",
+      "git": "https://github.com/tacheraSasi/templui.git"
+    },
+    {
+      "dir": "go/tidydock",
+      "git": "https://github.com/tacheraSasi/tidydock.git"
+    },
+    {
+      "dir": "go/uptime-cgo",
+      "git": "https://github.com/tacheraSasi/uptime-cgo.git"
+    },
+    {
+      "dir": "laravel/ParcelFlow",
+      "git": "https://github.com/GODFREY-EM/ParcelFlow.git"
+    },
+    {
+      "dir": "laravel/nazareth",
+      "git": "https://github.com/GODFREY-EM/nazareth.git"
+    },
+    {
+      "dir": "learn/ride-sharing",
+      "git": "https://github.com/tachRoutine/ride-sharing.git"
+    },
+    {
+      "dir": "nestjs/jaliFund-backend",
+      "git": "https://github.com/ekilie/jaliFund-backend.git"
+    },
+    {
+      "dir": "nestjs/nestjs-rest-starter",
+      "git": "https://github.com/tacheraSasi/nestjs-rest-starter.git"
+    },
+    {
+      "dir": "nextjs/ellie-website",
+      "git": "https://github.com/tacheraSasi/ellie-website.git"
+    },
+    {
+      "dir": "nextjs/elveth",
+      "git": "https://github.com/tacheraSasi/elveth.git"
+    },
+    {
+      "dir": "nextjs/instant-roaster-machine",
+      "git": "https://github.com/tachRoutine/instant-roaster-machine.git"
+    },
+    {
+      "dir": "nextjs/next-folio",
+      "git": "https://github.com/tacheraSasi/next-folio.git"
+    },
+    {
+      "dir": "nextjs/snaki-game-webiste",
+      "git": "https://github.com/tacheraSasi/snaki-game-webiste.git"
+    },
+    {
+      "dir": "nextjs/v2",
+      "git": "https://github.com/ekilie/v2.git"
+    },
+    {
+      "dir": "npm/jwt-expiry",
+      "git": "https://github.com/tacheraSasi/jwt-expiry.git"
+    },
+    {
+      "dir": "npm/nestjs-conditional-validators",
+      "git": "https://github.com/tacheraSasi/nestjs-conditional-validators.git"
+    },
+    {
+      "dir": "php/beamdrop-laravel-example",
+      "git": "https://github.com/tacheraSasi/beamdrop-laravel-example.git"
+    },
+    {
+      "dir": "py/expo-zed-theme",
+      "git": "https://github.com/tacheraSasi/expo-zed-theme.git"
+    },
+    {
+      "dir": "py/interview-as-a-service",
+      "git": "https://github.com/508-dev/interview-as-a-service.git"
+    },
+    {
+      "dir": "recreational/Metra-Digital-Website",
+      "git": "https://github.com/Eliaphilip/Metra-Digital-Website.git"
+    },
+    {
+      "dir": "recreational/MuseScore",
+      "git": "https://github.com/musescore/MuseScore.git"
+    },
+    {
+      "dir": "recreational/RedactedOS",
+      "git": "https://github.com/tacheraSasi/RedactedOS.git"
+    },
+    {
+      "dir": "recreational/ccs",
+      "git": "https://github.com/tacheraSasi/ccs.git"
+    },
+    {
+      "dir": "recreational/codecrafters-dns-server-go",
+      "git": "https://git.codecrafters.io/17b8367603dfba91"
+    },
+    {
+      "dir": "recreational/codecrafters/shell-go",
+      "git": "https://git.codecrafters.io/d5a249b8332fa1e3"
+    },
+    {
+      "dir": "recreational/coreutils",
+      "git": "https://github.com/tacheraSasi/coreutils.git"
+    },
+    {
+      "dir": "recreational/degoog/degoog",
+      "git": "https://github.com/tacheraSasi/degoog.git"
+    },
+    {
+      "dir": "recreational/echo-c",
+      "git": "https://github.com/tachRoutine/echo-c.git"
+    },
+    {
+      "dir": "recreational/fabric-canvas",
+      "git": "https://github.com/tacheraSasi/fabric-canvas.git"
+    },
+    {
+      "dir": "recreational/go",
+      "git": "https://github.com/tacheraSasi/go.git"
+    },
+    {
+      "dir": "recreational/handbuilt-linux",
+      "git": "https://github.com/tacheraSasi/distrox.git"
+    },
+    {
+      "dir": "recreational/htop",
+      "git": "https://github.com/htop-dev/htop"
+    },
+    {
+      "dir": "recreational/kijumbe-app-backend",
+      "git": "https://github.com/smart-programers/kijumbe-app-backend.git"
+    },
+    {
+      "dir": "recreational/mefolio",
+      "git": "https://github.com/tacheraSasi/tacheraSasi.github.io.git"
+    },
+    {
+      "dir": "recreational/mole",
+      "git": "https://github.com/tacheraSasi/Mole.git"
+    },
+    {
+      "dir": "recreational/odysseus",
+      "git": "https://github.com/tacheraSasi/odysseus.git"
+    },
+    {
+      "dir": "recreational/pocketbase",
+      "git": "https://github.com/ekilie/baas.git"
+    },
+    {
+      "dir": "recreational/spank",
+      "git": "https://github.com/tacheraSasi/spank.git"
+    },
+    {
+      "dir": "recreational/spinel",
+      "git": "https://github.com/rofl0r/spinel.git"
+    },
+    {
+      "dir": "recreational/systray",
+      "git": "https://github.com/getlantern/systray"
+    },
+    {
+      "dir": "recreational/tz-stack-registry",
+      "git": "https://github.com/tacheraSasi/tz-stack-registry.git"
+    },
+    {
+      "dir": "recreational/works-on-my-container",
+      "git": "https://github.com/tacheraSasi/works-on-my-container.git"
+    },
+    {
+      "dir": "recreational/xv6-riscv",
+      "git": "https://github.com/tacheraSasi/xv6-riscv.git"
+    },
+    {
+      "dir": "recreational/zen-browser",
+      "git": "https://github.com/tacheraSasi/zen-browser.git"
+    },
+    {
+      "dir": "rn/aika",
+      "git": "https://github.com/tacheraSasi/expo-clerk-supabase.git"
+    },
+    {
+      "dir": "rn/beamdrop",
+      "git": "https://github.com/tachRoutine/beamdrop-reactnative.git"
+    },
+    {
+      "dir": "rn/beastmode",
+      "git": "https://github.com/tacheraSasi/beastmode.git"
+    },
+    {
+      "dir": "rn/brain-cache",
+      "git": "https://github.com/tacheraSasi/brain-cache.git"
+    },
+    {
+      "dir": "rn/contabo-vault",
+      "git": "https://github.com/tacheraSasi/contabo-vault"
+    },
+    {
+      "dir": "rn/expo",
+      "git": "https://github.com/tacheraSasi/expo.git"
+    },
+    {
+      "dir": "rn/expo-template",
+      "git": "https://github.com/tacheraSasi/expo-starter-kit.git"
+    },
+    {
+      "dir": "rn/just-decide",
+      "git": "https://github.com/tacheraSasi/just-decide.git"
+    },
+    {
+      "dir": "rn/localhost3000",
+      "git": "https://github.com/tacheraSasi/localhost3000.git"
+    },
+    {
+      "dir": "rn/meeinspire",
+      "git": "https://github.com/tacheraSasi/meeinspire.git"
+    },
+    {
+      "dir": "rn/pitchme",
+      "git": "https://github.com/tacheraSasi/pitchme.git"
+    },
+    {
+      "dir": "rn/qr-expo",
+      "git": "https://github.com/tacheraSasi/qr-expo.git"
+    },
+    {
+      "dir": "rn/snaki",
+      "git": "https://github.com/snakiGame/snaki.git"
+    },
+    {
+      "dir": "rn/watchOrNah",
+      "git": "https://github.com/tacheraSasi/watchOrNah.git"
+    },
+    {
+      "dir": "rn/yooo-native",
+      "git": "https://github.com/tacheraSasi/yooo-native.git"
+    },
+    {
+      "dir": "rust/build-my-own-in-rust",
+      "git": "https://github.com/tacheraSasi/build-my-own-in-rust.git"
+    },
+    {
+      "dir": "rust/eli",
+      "git": "https://github.com/tacheraSasi/eli.git"
+    },
+    {
+      "dir": "rust/rage-runner",
+      "git": "https://github.com/tacheraSasi/rage-runner.git"
+    },
+    {
+      "dir": "study/system-design-notes",
+      "git": "https://github.com/liquidslr/system-design-notes.git"
+    },
+    {
+      "dir": "ts/electron-website-wrapper",
+      "git": "https://github.com/tacheraSasi/electron-website-wrapper.git"
+    },
+    {
+      "dir": "ts/leetcode",
+      "git": "https://github.com/tacheraSasi/leetcode.git"
+    },
+    {
+      "dir": "vint/cls-vint",
+      "git": "https://github.com/tacheraSasi/cls-vint.git"
+    },
+    {
+      "dir": "vint/linguist",
+      "git": "https://github.com/tacheraSasi/linguist.git"
+    },
+    {
+      "dir": "vint/movebin-vint",
+      "git": "https://github.com/vintlang/movebin-vint.git"
+    },
+    {
+      "dir": "vint/overseer",
+      "git": "https://github.com/tacheraSasi/overseer.git"
+    },
+    {
+      "dir": "vint/vintlang",
+      "git": "https://github.com/vintlang/vintlang.git"
+    },
+    {
+      "dir": "vint/vscode-extension",
+      "git": "https://github.com/vintlang/vscode-extension.git"
+    },
+    {
+      "dir": "vint/vvault",
+      "git": "https://github.com/tacheraSasi/vvault.git"
+    },
+    {
+      "dir": "vint/zed-vint",
+      "git": "https://github.com/vintlang/zed-vint.git"
+    },
+    {
+      "dir": "zig/ccat",
+      "git": "https://github.com/tacheraSasi/ccat.git"
+    },
+    {
+      "dir": "zig/coreutils",
+      "git": "https://github.com/tacheraSasi/zig-coreutils.git"
+    },
+    {
+      "dir": "zig/cpwd",
+      "git": "https://github.com/tacheraSasi/cpwd.git"
+    },
+    {
+      "dir": "zig/exercises",
+      "git": "https://github.com/tacheraSasi/zig-exercises.git"
+    },
+    {
+      "dir": "zig/explorations",
+      "git": "https://github.com/tachRoutine/zig-explorations.git"
+    },
+    {
+      "dir": "zig/ghostty",
+      "git": "https://github.com/tacheraSasi/ghostty.git"
+    },
+    {
+      "dir": "zig/mefolio",
+      "git": "https://github.com/tacheraSasi/mefolio.git"
+    },
+    {
+      "dir": "zig/mf",
+      "git": "https://github.com/tacheraSasi/mf.git"
+    },
+    {
+      "dir": "zig/movebin-zig",
+      "git": "https://github.com/tacheraSasi/movebin-zig.git"
+    },
+    {
+      "dir": "zig/nightwatch",
+      "git": "https://github.com/tacheraSasi/nightwatch.git"
+    },
+    {
+      "dir": "zig/playground",
+      "git": "https://github.com/tacheraSasi/ziex-playground.git"
+    },
+    {
+      "dir": "zig/resources",
+      "git": "https://github.com/tacheraSasi/zig-resources.git"
+    },
+    {
+      "dir": "zig/stdio",
+      "git": "https://github.com/tacheraSasi/stdio-zig.git"
+    },
+    {
+      "dir": "zig/zat",
+      "git": "https://github.com/tacheraSasi/zat.git"
+    },
+    {
+      "dir": "zig/zig",
+      "git": "https://codeberg.org/tachRoutine/zig.git"
+    },
+    {
+      "dir": "zig/zig-book",
+      "git": "https://github.com/tacheraSasi/zig-book.git"
+    },
+    {
+      "dir": "zig/zls",
+      "git": "https://github.com/zigtools/zls"
+    },
+    {
+      "dir": "zig/zx",
+      "git": "https://github.com/tacheraSasi/zx.git"
+    }
+  ]
+}
