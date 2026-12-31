@@ -2,6 +2,10 @@
   "version": 1,
   "projects": [
     {
+      "dir": "0xVim",
+      "git": "https://github.com/tacheraSasi/0xVim.git"
+    },
+    {
       "dir": "bible-master",
       "git": "https://github.com/ekilie/openbiblia.git"
     },
@@ -38,8 +42,20 @@
       "git": "https://github.com/ekilie/listen.git"
     },
     {
+      "dir": "expo-starter-kit",
+      "git": "https://github.com/tacheraSasi/expo-starter-kit.git"
+    },
+    {
+      "dir": "expo-zed-theme",
+      "git": "https://github.com/tacheraSasi/expo-zed-theme.git"
+    },
+    {
       "dir": "go/asynq",
       "git": "https://github.com/tacheraSasi/asynq.git"
+    },
+    {
+      "dir": "go/avengers-doomsday-watch",
+      "git": "https://github.com/tacheraSasi/doomsday-watch.git"
     },
     {
       "dir": "go/beamdrop",
@@ -126,6 +142,10 @@
       "git": "https://github.com/tacheraSasi/pgrelay.git"
     },
     {
+      "dir": "go/pocketone",
+      "git": "https://github.com/ekilie/pocketone.git"
+    },
+    {
       "dir": "go/practice",
       "git": "https://github.com/tachRoutine/golang-daily.git"
     },
@@ -160,6 +180,10 @@
     {
       "dir": "go/uptime-cgo",
       "git": "https://github.com/tacheraSasi/uptime-cgo.git"
+    },
+    {
+      "dir": "go/works-on-my-container",
+      "git": "https://github.com/tacheraSasi/works-on-my-container"
     },
     {
       "dir": "laravel/ParcelFlow",
@@ -214,6 +238,10 @@
       "git": "https://github.com/tacheraSasi/nestjs-conditional-validators.git"
     },
     {
+      "dir": "obsidian-vault",
+      "git": "https://github.com/tacheraSasi/obsidian-vault.git"
+    },
+    {
       "dir": "php/beamdrop-laravel-example",
       "git": "https://github.com/tacheraSasi/beamdrop-laravel-example.git"
     },
@@ -224,6 +252,10 @@
     {
       "dir": "py/interview-as-a-service",
       "git": "https://github.com/508-dev/interview-as-a-service.git"
+    },
+    {
+      "dir": "rea/somewhere",
+      "git": "https://github.com/tacheraSasi/somewhere-else.git"
     },
     {
       "dir": "recreational/Metra-Digital-Website",
@@ -310,6 +342,10 @@
       "git": "https://github.com/getlantern/systray"
     },
     {
+      "dir": "recreational/text-game-vanillajs",
+      "git": "https://github.com/tacheraSasi/text-game-vanillajs.git"
+    },
+    {
       "dir": "recreational/tz-stack-registry",
       "git": "https://github.com/tacheraSasi/tz-stack-registry.git"
     },
@@ -350,6 +386,10 @@
       "git": "https://github.com/tacheraSasi/expo.git"
     },
     {
+      "dir": "rn/expo-starter-kit",
+      "git": "https://github.com/tacheraSasi/expo-starter-kit.git"
+    },
+    {
       "dir": "rn/expo-template",
       "git": "https://github.com/tacheraSasi/expo-starter-kit.git"
     },
@@ -360,6 +400,10 @@
     {
       "dir": "rn/localhost3000",
       "git": "https://github.com/tacheraSasi/localhost3000.git"
+    },
+    {
+      "dir": "rn/mdr",
+      "git": "https://github.com/tacheraSasi/mdr"
     },
     {
       "dir": "rn/meeinspire",
@@ -442,6 +486,10 @@
       "git": "https://github.com/vintlang/zed-vint.git"
     },
     {
+      "dir": "wipe-work-machine",
+      "git": "https://github.com/tacheraSasi/wipe-work-machine.git"
+    },
+    {
       "dir": "zig/ccat",
       "git": "https://github.com/tacheraSasi/ccat.git"
     },
@@ -454,6 +502,10 @@
       "git": "https://github.com/tacheraSasi/cpwd.git"
     },
     {
+      "dir": "zig/dvui-demo",
+      "git": "https://github.com/david-vanderson/dvui-demo.git"
+    },
+    {
       "dir": "zig/exercises",
       "git": "https://github.com/tacheraSasi/zig-exercises.git"
     },
@@ -464,6 +516,10 @@
     {
       "dir": "zig/ghostty",
       "git": "https://github.com/tacheraSasi/ghostty.git"
+    },
+    {
+      "dir": "zig/lings",
+      "git": "https://github.com/tacheraSasi/zig-exercises.git"
     },
     {
       "dir": "zig/mefolio",
@@ -486,6 +542,10 @@
       "git": "https://github.com/tacheraSasi/ziex-playground.git"
     },
     {
+      "dir": "zig/px",
+      "git": "https://github.com/tacheraSasi/zigpx.git"
+    },
+    {
       "dir": "zig/resources",
       "git": "https://github.com/tacheraSasi/zig-resources.git"
     },
@@ -504,6 +564,10 @@
     {
       "dir": "zig/zig-book",
       "git": "https://github.com/tacheraSasi/zig-book.git"
+    },
+    {
+      "dir": "zig/ziget",
+      "git": "https://github.com/tacheraSasi/ziget.git"
     },
     {
       "dir": "zig/zls",
